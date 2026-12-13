@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b7ldvtv45qpaa"]
+
+[ext_resource type="Script" uid="uid://doyy1d4cekmee" path="res://AC_project/Scripts/player.gd" id="1_aok6q"]
+[ext_resource type="Texture2D" uid="uid://fo2rxie8w5qf" path="res://AC_project/9879.png" id="1_c3rfe"]
+[ext_resource type="PackedScene" uid="uid://bmpod267dir1h" path="res://AC_project/Scenes/bullet.tscn" id="2_bullet"]
+
+[node name="Player" type="CharacterBody2D" unique_id=841355926 groups=["wrappable"]]
+script = ExtResource("1_aok6q")
+turn_speed_deg = 500.0
+max_speed = 1000.0
+acceleration = 1500.0
+thrust_turn_speed_loss = 0.0
+coast_steer_deg = 40.0
+bullet_scene = ExtResource("2_bullet")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1863753988]
+rotation = 2.3561945
+texture = ExtResource("1_c3rfe")
+
+[node name="Hurtbox" type="CollisionPolygon2D" parent="." unique_id=103690316]
+rotation = 2.3561945
+polygon = PackedVector2Array(-63, 202, 183, -72, -207, -234, -240, -217)

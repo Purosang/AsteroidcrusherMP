@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bmpod267dir1h"]
+
+[ext_resource type="Script" uid="uid://dqkcii40bpjwt" path="res://bullet.gd" id="1_ghan2"]
+[ext_resource type="Texture2D" uid="uid://bmo3sn48b4qht" path="res://AC_project/ChaHap.png" id="2_se62q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
+radius = 1.0
+
+[node name="Bullet" type="Area2D" unique_id=1847114808]
+scale = Vector2(5, 5)
+script = ExtResource("1_ghan2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1950242616]
+texture = ExtResource("2_se62q")
+offset = Vector2(-0.495, 1.405)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=354344506]
+shape = SubResource("CircleShape2D_yf5fn")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://wh4t8avhaeft"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2an1"]
+
+[node name="Asteroid" type="Area2D" unique_id=1187614771]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=19917047]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1935875305]
+shape = SubResource("RectangleShape2D_f2an1")

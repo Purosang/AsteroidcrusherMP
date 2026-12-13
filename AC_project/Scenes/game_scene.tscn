@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://mu3s7mfq1seq"]
+
+[ext_resource type="PackedScene" uid="uid://b7ldvtv45qpaa" path="res://AC_project/Scenes/player.tscn" id="1_wp0ud"]
+[ext_resource type="AudioStream" uid="uid://diwlnnstnrk8l" path="res://AC_project/Assets/SPREAD. - Release.mp3" id="2_0gvd0"]
+[ext_resource type="Script" uid="uid://ch6cjetithvrt" path="res://AC_project/Scripts/arena_wrap.gd" id="3_wrap"]
+
+[node name="GameScene" type="Node2D" unique_id=1495228272]
+
+[node name="Player" parent="." unique_id=841355926 instance=ExtResource("1_wp0ud")]
+scale = Vector2(0.105, 0.105)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2021110812]
+scale = Vector2(0.22, 0.22)
+zoom = Vector2(0.62, 0.62)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1772461788]
+z_index = -1
+offset_left = -1061.0
+offset_top = -618.0
+offset_right = 1018.0
+offset_bottom = 655.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=822189237]
+stream = ExtResource("2_0gvd0")
+volume_db = -20.547
+autoplay = true
+parameters/looping = true
+
+[node name="ArenaWrap" type="Node2D" parent="." unique_id=1247137481 node_paths=PackedStringArray("camera")]
+script = ExtResource("3_wrap")
+camera = NodePath("../Camera2D")
